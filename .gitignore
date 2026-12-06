@@ -1,0 +1,8 @@
+# NEVER commit plaintext customer data or build artifacts
+customers-data.json
+*.xlsx
+*.csv
+*.bak
+build-encrypted.js
+app-template.html
+.pin-secret
