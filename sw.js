@@ -1,4 +1,4 @@
-const CACHE_NAME = 'credit-search-app-v2';
+const CACHE_NAME = 'credit-search-app-v3';
 const ASSETS = [
   './',
   './index.html',
